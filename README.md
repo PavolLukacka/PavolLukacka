@@ -1,6 +1,6 @@
 ### Pavol Lukačka
 
-Fotovoltika v Národnom energetickom projekte – návrh FV elektrární s batériami a softvér okolo nich.
+Fotovoltika v spoločnosti Národný energetický projekt, a.s. – návrh FV elektrární s batériami a softvér okolo nich.
 Väčšinou C# / ASP.NET Core na serveri a C/C++ na ESP32, medzi tým Modbus a meniče SOFAR.
 
 #### Práca
