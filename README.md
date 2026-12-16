@@ -3,12 +3,9 @@
 Integrácia systémov, automatizácia a vývoj softvéru. Píšem firmvér na riadenie zariadení a webové aplikácie
 na zber a analýzu dát. Pomáha mi pri tom prax z návrhu, montáže a diagnostiky fotovoltiky v teréne.
 
-[LinkedIn](https://linkedin.com/in/lukackapavol)
-
 #### Práca – Národný Energetický Projekt, a.s. (od 2021)
 
-Vediem návrh a kontrolu inštalácií FV (tím 4 ľudí), predtým projektant fotovoltiky. Za sebou mám 1 150+ návrhov,
-hlavne pre rodinné domy: výber komponentov, dimenzovanie meničov, stringov a kabeláže, schémy v CAD.
+Za sebou mám 1 150+ návrhov FV, hlavne pre rodinné domy: výber komponentov, dimenzovanie meničov, stringov a kabeláže, schémy v CAD.
 
 - **[NestStats](https://github.com/PavolLukacka/NestStats)** – regulátor ohrevu vody z prebytkov FV, nasadený
   u 10+ klientov. ESP32 číta menič cez Modbus/RS485, posiela dáta cez HTTPS do Supabase a ohrev riadi lokálne
